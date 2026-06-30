@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Environment and local runtime
+.env
+.env.*
+!.env.example
+.DS_Store
+.codex_runtime/
+canvas/
+outputs/
+tmp/
+
+# Databases and generated data
+*.db
+*.db-*
+data/*.db
+data/*.db-*
+data/admissions.db
+data/gaokao.db
+data/zhejiang/raw/
+data/zhejiang/normalized/
+data/zhejiang/manifests/
+data/**/*.pdf
+data/**/*.xls
+data/**/*.xlsx
+data/**/*.rar
+data/**/*.zip
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+frontend/vite.config.d.ts
+frontend/vite.config.js
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

@@ -1,0 +1,4 @@
+interface:
+  display_name: "高考志愿参考顾问"
+  short_description: "根据分数位次、选科、兴趣与就业证据生成可解释的冲稳保志愿建议"
+  default_prompt: "使用 $gaokao-volunteer-advisor 根据我的省份、选科、分数位次和兴趣，给出有来源、有风险提示的冲稳保志愿参考。"

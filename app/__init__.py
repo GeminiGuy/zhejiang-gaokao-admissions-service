@@ -1,0 +1,2 @@
+"""Gaokao volunteer advisor service."""
+

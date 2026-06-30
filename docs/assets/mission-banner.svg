@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 1280 560" role="img" aria-labelledby="title desc">
+  <title id="title">科技平权使命图</title>
+  <desc id="desc">用开源技术帮助普通家庭获得免费的高考志愿填报参考服务</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="0.55" stop-color="#eef6ff"/>
+      <stop offset="1" stop-color="#ecfdf5"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#2454d6"/>
+      <stop offset="1" stop-color="#00a878"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#1e293b" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="560" fill="url(#bg)"/>
+  <circle cx="1118" cy="120" r="100" fill="#dbeafe" opacity="0.62"/>
+  <circle cx="152" cy="482" r="128" fill="#d1fae5" opacity="0.72"/>
+  <circle cx="1060" cy="438" r="64" fill="#dcfce7" opacity="0.42"/>
+  <g filter="url(#shadow)">
+    <rect x="72" y="70" width="1136" height="420" rx="34" fill="#ffffff" opacity="0.96"/>
+  </g>
+  <rect x="116" y="122" width="84" height="84" rx="26" fill="url(#brand)"/>
+  <text x="158" y="176" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="39" font-weight="800" fill="#ffffff">浙</text>
+  <text x="236" y="146" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="800" fill="#2454d6" letter-spacing="4">GAOKAO ADMISSIONS SERVICE</text>
+  <text x="236" y="214" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="46" font-weight="900" fill="#0f172a">让每个普通家庭</text>
+  <text x="236" y="272" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="46" font-weight="900" fill="#0f172a">都能获得免费的</text>
+  <text x="236" y="330" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="46" font-weight="900" fill="#0f172a">高考志愿参考服务</text>
+  <rect x="236" y="356" width="600" height="8" rx="4" fill="url(#brand)"/>
+  <text x="236" y="410" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#334155">科技平权不是口号，是把数据、规则、解释和风险提示交到每个家庭手里。</text>
+  <text x="236" y="448" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#334155">愿高等教育在关键选择时刻，再次靠近公平。</text>
+  <g transform="translate(914 318)">
+    <rect width="218" height="54" rx="27" fill="#ecfdf5" stroke="#bbf7d0"/>
+    <text x="109" y="36" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="800" fill="#047857">永久免费开源</text>
+  </g>
+</svg>
